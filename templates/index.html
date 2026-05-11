@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tic Tac Toe | Minimax Algorithm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Tic Tac Toe</h1>
+            <p class="subtitle">Powered by <span class="highlight">Minimax Algorithm</span> with Alpha-Beta Pruning</p>
+        </header>
+
+        <div class="game-info">
+            <div class="player you">
+                <span class="symbol">X</span>
+                <span class="label">You</span>
+            </div>
+            <div class="vs">VS</div>
+            <div class="player ai">
+                <span class="symbol">O</span>
+                <span class="label">AI</span>
+            </div>
+        </div>
+
+        <div class="status" id="status">Your turn — choose a cell</div>
+
+        <div class="board" id="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <button class="btn-reset" id="resetBtn">New Game</button>
+
+        <div class="score-board">
+            <div class="score">
+                <span class="score-label">You</span>
+                <span class="score-value" id="humanScore">0</span>
+            </div>
+            <div class="score">
+                <span class="score-label">Draws</span>
+                <span class="score-value" id="drawScore">0</span>
+            </div>
+            <div class="score">
+                <span class="score-label">AI</span>
+                <span class="score-value" id="aiScore">0</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>Built with Python Flask & Minimax AI — <a href="https://github.com/talya-git" target="_blank">Talya Toledano</a></p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='game.js') }}"></script>
+</body>
+</html>
